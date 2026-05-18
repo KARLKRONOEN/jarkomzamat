@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JarKom Interactive — E-Learning Jaringan Komputer</title>
+  <meta name="description" content="Platform e-learning interaktif untuk mempelajari Jaringan Komputer. Topologi jaringan interaktif, kalkulator IP, dan kuis online.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── NAVIGATION ── -->
+<nav>
+  <div class="nav-logo">⚡ JarKom</div>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#hero">Beranda</a></li>
+    <li><a href="#materi">Materi</a></li>
+    <li><a href="#topologi">Topologi</a></li>
+    <li><a href="#perangkat">Perangkat</a></li>
+    <li><a href="#osi">OSI Model</a></li>
+    <li><a href="#ipcalc">IP Calc</a></li>
+    <li><a href="#kuis" class="nav-cta">Mulai Kuis</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <canvas id="particles-canvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="dot"></span>Platform Interaktif Baru</div>
+    <h1 class="hero-title">
+      Kuasai <span class="gradient-text">Jaringan Komputer</span><br>dengan Cara Menyenangkan
+    </h1>
+    <p class="hero-subtitle">
+      Pelajari topologi, perangkat, protokol, dan subnetting melalui diagram interaktif, animasi, dan kuis yang menarik.
+    </p>
+    <div class="hero-btns">
+      <a href="#materi" class="btn-primary">🚀 Mulai Belajar</a>
+      <a href="#topologi" class="btn-outline">🗺️ Lihat Topologi</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">6</div><div class="stat-label">Topologi Interaktif</div></div>
+      <div class="stat"><div class="stat-num">7</div><div class="stat-label">Layer OSI</div></div>
+      <div class="stat"><div class="stat-num">10</div><div class="stat-label">Soal Kuis</div></div>
+      <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Semangat Belajar</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MATERI ── -->
+<section id="materi">
+  <div class="container">
+    <div class="fade-in">
+      <span class="section-tag">📚 Materi Pembelajaran</span>
+      <h2 class="section-title">Topik yang Akan Dipelajari</h2>
+      <p class="section-desc">Materi lengkap dari dasar hingga lanjutan, disusun secara sistematis untuk pemahaman optimal.</p>
+    </div>
+    <div class="materi-grid">
+
+      <div class="accordion-item fade-in">
+        <div class="accordion-header">
+          <span class="accordion-icon">🌐</span>
+          <span class="accordion-title">Pengantar Jaringan Komputer</span>
+          <span class="accordion-chevron">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="accordion-content">
+            <p>Jaringan komputer adalah sekumpulan perangkat yang saling terhubung untuk berbagi sumber daya dan informasi.</p>
+            <ul>
+              <li>Definisi dan manfaat jaringan komputer</li>
+              <li>Jenis jaringan: LAN, MAN, WAN</li>
+              <li>Komponen dasar jaringan</li>
+              <li>Sejarah dan perkembangan internet</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item fade-in">
+        <div class="accordion-header">
+          <span class="accordion-icon">🗺️</span>
+          <span class="accordion-title">Topologi Jaringan</span>
+          <span class="accordion-chevron">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="accordion-content">
+            <p>Topologi menggambarkan susunan fisik atau logis perangkat dalam jaringan dan cara mereka saling terhubung.</p>
+            <ul>
+              <li>Topologi Star, Bus, Ring</li>
+              <li>Topologi Mesh, Tree, Hybrid</li>
+              <li>Kelebihan dan kekurangan masing-masing</li>
+              <li>Pemilihan topologi yang tepat</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item fade-in">
+        <div class="accordion-header">
+          <span class="accordion-icon">📡</span>
+          <span class="accordion-title">Media Transmisi</span>
+          <span class="accordion-chevron">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="accordion-content">
+            <p>Media transmisi adalah jalur fisik yang digunakan untuk mentransmisikan data antar perangkat dalam jaringan.</p>
+            <ul>
+              <li>Kabel UTP (Unshielded Twisted Pair)</li>
+              <li>Kabel Coaxial dan STP</li>
+              <li>Fiber Optic: Single & Multimode</li>
+              <li>Nirkabel: Wi-Fi, Bluetooth, Microwave</li>
+              <li>Perbandingan bandwidth dan jangkauan</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item fade-in">
+        <div class="accordion-header">
+          <span class="accordion-icon">🔢</span>
+          <span class="accordion-title">IP Address & Subnetting</span>
+          <span class="accordion-chevron">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="accordion-content">
+            <p>IP Address adalah identitas unik setiap perangkat dalam jaringan TCP/IP yang memungkinkan komunikasi antar perangkat.</p>
+            <ul>
+              <li>IPv4 vs IPv6</li>
+              <li>Kelas IP: A, B, C, D, E</li>
+              <li>Subnet mask dan CIDR notation</li>
+              <li>Cara menghitung subnetting</li>
+              <li>IP publik vs IP privat</li>
+              <li>DHCP dan IP statis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item fade-in">
+        <div class="accordion-header">
+          <span class="accordion-icon">📋</span>
+          <span class="accordion-title">Protokol Jaringan</span>
+          <span class="accordion-chevron">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="accordion-content">
+            <p>Protokol adalah aturan dan standar yang mengatur bagaimana data dikomunikasikan antar perangkat dalam jaringan.</p>
+            <ul>
+              <li>TCP/IP: fondasi internet</li>
+              <li>HTTP/HTTPS: web browsing</li>
+              <li>FTP/SFTP: transfer file</li>
+              <li>DNS: resolusi nama domain</li>
+              <li>DHCP: alokasi IP otomatis</li>
+              <li>ICMP: diagnostik jaringan (ping)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item fade-in">
+        <div class="accordion-header">
+          <span class="accordion-icon">🔒</span>
+          <span class="accordion-title">Keamanan Jaringan</span>
+          <span class="accordion-chevron">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="accordion-content">
+            <p>Keamanan jaringan bertujuan melindungi data dan sumber daya dari akses tidak sah, serangan, dan ancaman.</p>
+            <ul>
+              <li>Firewall dan IDS/IPS</li>
+              <li>VPN (Virtual Private Network)</li>
+              <li>Enkripsi SSL/TLS</li>
+              <li>Serangan umum: DDoS, MITM, Phishing</li>
+              <li>Best practices keamanan jaringan</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── TOPOLOGI INTERAKTIF ── -->
+<section id="topologi">
+  <div class="container">
+    <div class="fade-in">
+      <span class="section-tag">🗺️ Topologi Interaktif</span>
+      <h2 class="section-title">Eksplorasi Topologi Jaringan</h2>
+      <p class="section-desc">Klik node pada diagram untuk melihat penjelasannya. Aktifkan animasi untuk melihat alur data secara real-time.</p>
+    </div>
+
+    <div class="topology-tabs fade-in">
+      <button class="topo-tab active" data-topo="star" onclick="switchTopology('star')">⭐ Star</button>
+      <button class="topo-tab" data-topo="bus" onclick="switchTopology('bus')">🚌 Bus</button>
+      <button class="topo-tab" data-topo="ring" onclick="switchTopology('ring')">💍 Ring</button>
+      <button class="topo-tab" data-topo="mesh" onclick="switchTopology('mesh')">🕸️ Mesh</button>
+      <button class="topo-tab" data-topo="tree" onclick="switchTopology('tree')">🌳 Tree</button>
+      <button class="topo-tab" data-topo="hybrid" onclick="switchTopology('hybrid')">🔀 Hybrid</button>
+    </div>
+
+    <div class="topology-workspace fade-in">
+      <div class="canvas-wrapper">
+        <canvas id="topo-canvas"></canvas>
+        <div class="canvas-hint">💡 Klik node untuk info • Aktifkan animasi untuk lihat alur data</div>
+      </div>
+
+      <div class="topo-info-panel">
+        <div class="topo-detail-card">
+          <h4 id="topo-name">Star (Bintang)</h4>
+          <p id="topo-desc">Semua perangkat terhubung ke satu titik pusat.</p>
+        </div>
+
+        <div class="topo-detail-card">
+          <div class="topo-props">
+            <div class="prop-row"><span class="prop-label">💰 Biaya</span><span class="prop-badge badge-yellow" id="prop-cost">Sedang</span></div>
+            <div class="prop-row"><span class="prop-label">⚠️ Fault Tolerance</span><span class="prop-badge badge-red" id="prop-fault">Tergantung pusat</span></div>
+            <div class="prop-row"><span class="prop-label">⚡ Kecepatan</span><span class="prop-badge badge-green" id="prop-speed">Cepat</span></div>
+            <div class="prop-row"><span class="prop-label">📈 Skalabilitas</span><span class="prop-badge badge-blue" id="prop-scalability">Mudah</span></div>
+          </div>
+        </div>
+
+        <div class="topo-detail-card">
+          <h4 style="margin-bottom:0.6rem;font-size:0.85rem;color:#8892b0">INFO NODE</h4>
+          <div class="node-info-box" id="node-info">
+            <em style="opacity:0.5">Klik node pada diagram untuk melihat keterangannya...</em>
+          </div>
+        </div>
+
+        <div class="anim-controls">
+          <button class="anim-btn" id="btn-play" onclick="toggleAnimation()">▶ Animasi</button>
+          <button class="anim-btn" onclick="switchTopology(document.querySelector('.topo-tab.active').dataset.topo)">🔄 Reset</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PERANGKAT ── -->
+<section id="perangkat">
+  <div class="container">
+    <div class="fade-in">
+      <span class="section-tag">🔌 Perangkat Jaringan</span>
+      <h2 class="section-title">Kenali Perangkat Jaringan</h2>
+      <p class="section-desc">Klik kartu perangkat untuk melihat detail fungsi, lapisan OSI, dan spesifikasi teknisnya.</p>
+    </div>
+    <div class="device-grid" id="device-grid"></div>
+  </div>
+</section>
+
+<!-- ── DEVICE MODAL ── -->
+<div class="modal-overlay" id="device-modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-icon" id="modal-icon">🔀</div>
+    <div class="modal-title" id="modal-title">Router</div>
+    <div class="modal-layer" id="modal-layer">Layer 3 — Network</div>
+    <p class="modal-desc" id="modal-desc"></p>
+    <div class="modal-specs" id="modal-specs"></div>
+  </div>
+</div>
+
+<!-- ── OSI MODEL ── -->
+<section id="osi" style="background:var(--bg-secondary)">
+  <div class="container">
+    <div class="fade-in">
+      <span class="section-tag">📊 Model OSI & TCP/IP</span>
+      <h2 class="section-title">7 Layer OSI</h2>
+      <p class="section-desc">Klik setiap layer untuk melihat penjelasan detail, protokol, dan PDU yang digunakan.</p>
+    </div>
+    <div class="osi-wrapper fade-in">
+      <div class="osi-layers" id="osi-layers"></div>
+      <div class="osi-detail glass-card" id="osi-detail">
+        <p style="color:#8892b0;font-style:italic">Pilih layer untuk melihat detail...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── IP CALCULATOR ── -->
+<section id="ipcalc">
+  <div class="container">
+    <div class="fade-in">
+      <span class="section-tag">🧮 Kalkulator IP</span>
+      <h2 class="section-title">Subnet Calculator</h2>
+      <p class="section-desc">Hitung network address, broadcast, host range, dan informasi subnet secara otomatis.</p>
+    </div>
+    <div class="ipcalc-grid fade-in">
+      <div class="glass-card">
+        <h3 style="font-family:'Outfit',sans-serif;margin-bottom:1.2rem">Input</h3>
+        <div class="calc-form">
+          <div class="form-group">
+            <label for="ip-input">Alamat IP</label>
+            <input type="text" id="ip-input" class="form-input" value="192.168.1.100" placeholder="Contoh: 192.168.1.1">
+          </div>
+          <div class="form-group">
+            <label for="mask-input">Prefix Length (CIDR)</label>
+            <input type="number" id="mask-input" class="form-input" value="24" min="0" max="32" placeholder="Contoh: 24">
+          </div>
+          <button class="btn-primary" id="calc-btn" style="margin-top:0.5rem">⚡ Hitung Sekarang</button>
+        </div>
+        <div style="margin-top:1.5rem;padding:1rem;background:rgba(0,212,255,0.05);border-radius:10px;border:1px solid rgba(0,212,255,0.1)">
+          <p style="font-size:0.82rem;color:#8892b0;line-height:1.7">
+            <strong style="color:var(--blue)">Tips:</strong> CIDR /24 = 254 host, /16 = 65534 host, /8 = 16777214 host.
+            Subnet mask /24 setara dengan 255.255.255.0
+          </p>
+        </div>
+      </div>
+      <div class="glass-card">
+        <h3 style="font-family:'Outfit',sans-serif;margin-bottom:1.2rem">Hasil Kalkulasi</h3>
+        <div class="calc-results" id="calc-results">
+          <div style="color:#8892b0;font-size:0.9rem;text-align:center;padding:1rem">Masukkan IP dan klik hitung...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── KUIS ── -->
+<section id="kuis">
+  <div class="container">
+    <div class="fade-in">
+      <span class="section-tag">❓ Uji Pemahamanmu</span>
+      <h2 class="section-title">Kuis Jaringan Komputer</h2>
+      <p class="section-desc">10 pertanyaan pilihan ganda untuk menguji pemahaman kamu tentang jaringan komputer.</p>
+    </div>
+    <div class="quiz-container glass-card fade-in" id="quiz-container">
+      <div class="quiz-progress" id="quiz-progress">
+        <div class="progress-dot current"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+      </div>
+      <div class="quiz-question" id="quiz-question"></div>
+      <div class="quiz-options" id="quiz-options"></div>
+      <div class="quiz-feedback" id="quiz-feedback"></div>
+      <div class="quiz-meta">
+        <span class="quiz-counter" id="quiz-counter">1 / 10</span>
+        <button class="btn-primary" id="quiz-next" style="display:none;padding:0.6rem 1.5rem;font-size:0.9rem" onclick="nextQuestion()">Lanjut →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-logo">⚡ JarKom Interactive</div>
+  <p class="footer-text" style="margin-top:0.5rem">Platform E-Learning Jaringan Komputer Interaktif</p>
+  <p class="footer-text" style="margin-top:0.3rem">Dibuat dengan 💙 untuk para pelajar SMK/SMA Indonesia</p>
+</footer>
+
+<script src="topology.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
